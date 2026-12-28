@@ -1,0 +1,6 @@
+{
+  "name": "Noor al-Ilm",
+  "description": "An elegant Islamic educational companion with structured courses, Ustadh selection, lesson audio player, note-taking, local bookmarking, integrated Hijri calendar with fasting alerts, and charity hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
